@@ -24,6 +24,8 @@
 #include "d2ce\SkillConstants.h"
 #include "afxdialogex.h"
 
+#include <sstream>
+
 //---------------------------------------------------------------------------
 // CD2SkillTreeForm dialog
 
