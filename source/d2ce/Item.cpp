@@ -21,7 +21,6 @@
 #include "pch.h"
 #include "Item.h"
 
-#include <bitset>
 #include <sstream>
 //---------------------------------------------------------------------------
 namespace d2ce
